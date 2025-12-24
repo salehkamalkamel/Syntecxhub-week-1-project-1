@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="main.css" />
+
+    <title>Project #1 Portfolio</title>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="header__nav container">
+        <a href="index.html" class="header__nav--logo">Portfolio</a>
+        <ul>
+          <li><a href="index.html" class="header__nav--link">Home</a></li>
+          <li><a href="#about" class="header__nav--link">About</a></li>
+          <li>
+            <a href="#skills" class="header__nav--link">Skills</a>
+          </li>
+          <li><a href="#projects" class="header__nav--link">Projects</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="about section" id="about">
+        <div class="about__content container">
+          <h1 class="about__title">About Me</h1>
+          <p class="about__description text--mono">
+            Hello! I'm Saleh Kamal, a passionate web developer with a knack for
+            creating dynamic and responsive web applications. I love turning
+            ideas into reality through code.
+          </p>
+        </div>
+      </section>
+
+      <section class="skills section" id="skills">
+        <div class="skills__content container">
+          <h1 class="skills__title">Skills</h1>
+          <ul class="skills__list text--mono">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>React.js</li>
+            <li>Node.js</li>
+            <li>Git & GitHub</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="projects section" id="projects">
+        <div class="projects__content container">
+          <h1 class="projects__title">Projects</h1>
+          <div class="projects__grid">
+            <div class="project-card">
+              <h2 class="project-card__title">Project One</h2>
+              <p class="project-card__description text--mono">
+                A web application that allows users to track their tasks and
+                manage their time effectively.
+              </p>
+            </div>
+            <div class="project-card">
+              <h2 class="project-card__title">Project Two</h2>
+              <p class="project-card__description text--mono">
+                An e-commerce website built with React and Node.js, featuring a
+                user-friendly interface and secure payment options.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- contact me section -->
+        <section class="contact section" id="contact">
+            <div class="contact__content container">
+            <h1 class="contact__title">Contact Me</h1>
+            <p class="contact__description text--mono">
+                Feel free to reach out to me for collaborations or inquiries!
+            </p>
+            <ul class="contact__list">
+                <li>Email: <a href="mailto:saleh@example.com">saleh@example.com</a></li>
+                <li>GitHub: <a href="https://github.com/saleh-kamal">github.com/saleh-kamal</a></li>
+            </ul>
+        </div>
+    </section>
+    </main>
+  </body>
+</html>
